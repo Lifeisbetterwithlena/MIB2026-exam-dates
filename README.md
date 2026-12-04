@@ -43,7 +43,7 @@ Skipping step 2 means the page and the subscribed calendars show different dates
 ```
 
 - `data-date` (YYYY-MM-DD) drives the "in N days" counter (Shanghai time) and the calendar export.
-- The course class sets the color: `supply`, `chinese`, `beginners`, `finance`, `econ`, `strategy`, `ib`. A new course needs a color token in the `:root` blocks, a CSS class, and a legend entry.
+- The course class sets the color: `supply`, `chinese`, `beginners`, `finance`, `econ`, `strategy`, `ib`, `neg`. A new course needs a color token in the `:root` blocks, a CSS class, and a legend entry.
 - Not confirmed yet: add `<span class="tag">... tbc</span>` to the type. The word **tbc** in the tag keeps the row out of the calendar download and the `.ics` file.
 - Once a date is confirmed, remove the tag, then run `python3 build_ics.py`.
 - Dates that are not known at all go in the section "Dates not added yet" without `data-date`.
@@ -72,5 +72,5 @@ GitHub Pages serves the `main` branch from the root folder (Settings, Pages). Ev
 Keep this list current when dates get confirmed.
 
 - Basic Chinese final: probably 14 Jan.
-- Supply Chain report: mid Dec, about 10 days after the presentation.
-- Dates not added yet: Chinese for Beginner final, Intermediate and Advanced Chinese, International Business case discussion.
+- Supply Chain group report: 17 Dec is approximate (10 days after the 7 Dec presentation). Update it once the exact date is known.
+- Dates not added yet: Chinese for Beginner final, Intermediate and Advanced Chinese.
